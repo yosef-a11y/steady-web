@@ -230,7 +230,7 @@ bucket — so expect a discontinuity in channel reporting at that date rather th
 change.
 
 **The review count on the homepage is a real number and has to stay one.** The reviews
-section states "23 five-star reviews", counted against the Google Business Profile on
+section states "23 reviews", counted against the Google Business Profile on
 12 Nov 2026. Two rules: only ever change it to a figure someone has actually counted, and
 if in doubt leave it low. An undercount is harmless and self-correcting as reviews accrue;
 claiming more than the profile shows is the kind of thing that got the old fabricated stats
