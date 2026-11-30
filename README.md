@@ -229,13 +229,14 @@ lands in GA4 as `google / organic` with campaign `gbp` instead of its own `busin
 bucket — so expect a discontinuity in channel reporting at that date rather than a traffic
 change.
 
-**The review count on the homepage is a real number and has to stay one.** The reviews
-section states "23 reviews", counted against the Google Business Profile on
-12 Nov 2026. Two rules: only ever change it to a figure someone has actually counted, and
-if in doubt leave it low. An undercount is harmless and self-correcting as reviews accrue;
-claiming more than the profile shows is the kind of thing that got the old fabricated stats
-removed. Verification asserts the hero's "& N more" matches the wall, but nothing can check
-the 23 from inside this repo — that one is on a human.
+**The homepage states no review count, deliberately.** Yosef removed the wording on 30 Nov
+2026 — the hero had said "& thirteen more reviews" and the line above the wall had said "23
+reviews ... No fours, no threes." The hero figure had gone stale once before, which is why a
+verification check existed for it at all. If a number ever goes back, it has to be one
+someone actually counted against the Google Business Profile, and an undercount is the safe
+direction; claiming more than the profile shows is the kind of thing that got the old
+fabricated stats removed. Verification now asserts the absence instead: it fails if either
+line states a figure again.
 
 **Three reviews on the site aren't in the Business Profile export.** Steven Loeb (Quality
 Bath), Jack Richter (Bodno) and Kennard Hugo (Rosewood Recovery) don't appear in the 12 Nov
