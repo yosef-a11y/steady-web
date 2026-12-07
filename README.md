@@ -179,7 +179,7 @@ One page ranks for one search intent. To target a new phrase, add a folder with 
 
 ## Scripts in `tools/`
 
-Both are plain Python, no dependencies, and safe to re-run.
+The two Python scripts have no dependencies. All three are safe to re-run.
 
 - **`sync-nav.py`** — rewrites the header nav and footer link columns on every page from
   `index.html`, turning its `href="#x"` anchors into `href="/#x"`. `--check` reports drift and
@@ -198,14 +198,32 @@ Both are plain Python, no dependencies, and safe to re-run.
   22 pages as freshly written, which teaches crawlers to ignore the dates. `--check` reports
   without writing.
 
+- **`verify.mjs`** — loads every page in a headless browser and fails on anything broken. Run it
+  before every push:
+
+  ```
+  python3 -m http.server 8099 &
+  node tools/verify.mjs
+  ```
+
+  It checks each page returns 200, has exactly one `<h1>` in `main`, has a meta description of
+  120–160 characters, has a canonical matching its own URL, has valid JSON-LD with no HTML tags
+  inside it, logs no console errors, does not overflow horizontally at 320/375/768/1024/1440px,
+  and links only to pages that exist. It also checks the homepage states no review count, that
+  the header sticks, and that the hero button reaches the contact form.
+
+  Two of those checks exist because of specific past breakage. A regex meant to add internal
+  links twice matched text inside a JSON-LD block and injected an `<a href>` into a JSON string,
+  which silently broke the structured data; and the homepage twice carried a counted number of
+  reviews that went stale. Anything matching `/clients/` is skipped: that directory is a separate
+  project that only shares this repo's hosting.
+
 ## Editing content
 
 Everything is plain HTML — search for the text you want to change in `index.html` and edit it.
 
 Common edits:
 
-- **Stats band** — the `data-count`, `data-prefix`, `data-suffix`, and `data-decimals` attributes
-  drive the count-up animation. The visible text is the fallback for no-JS, so update both.
 - **Reviews** — the `#reviews` section holds real Google reviews, newest first. To add one, copy a
   `.testimonial-card` block and fill in the quote, initials, name, and month. The layout is a CSS
   masonry wall, so any number of reviews of any length arranges itself.
