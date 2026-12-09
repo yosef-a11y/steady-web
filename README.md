@@ -72,6 +72,22 @@ python3 -m http.server 8000
 Commit and push to the default branch. The Actions workflow builds and deploys in about a minute;
 watch it under the repo's **Actions** tab. That's the whole process.
 
+### If a deploy fails, do NOT use "Re-run failed jobs"
+
+The one trap in this pipeline. GitHub's artifact API is eventually consistent, so `deploy-pages`
+occasionally asks for the artifact a fraction of a second after it was uploaded and is told it
+doesn't exist — *"No artifacts named github-pages were found for this workflow run"*, right below
+a line saying the upload succeeded. It's a GitHub-side race, not a problem with the site. The
+workflow now retries the deploy step once, twenty seconds later, which should absorb it.
+
+Re-running the job makes it permanently worse. A re-run repeats the upload step, and
+`upload-pages-artifact` doesn't overwrite, so the run then holds **two** artifacts named
+`github-pages` and every further attempt fails with *"Multiple artifacts ... Artifact count
+is 2."* Once a run is in that state it can never go green, no matter how many times it's re-run.
+
+To recover a failed deploy, start a **fresh run**: push again (an empty commit is fine), or
+dispatch the workflow from the Actions tab.
+
 ## One-time setup
 
 ### 1. Enable GitHub Pages
