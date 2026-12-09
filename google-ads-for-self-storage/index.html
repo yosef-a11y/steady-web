@@ -101,11 +101,15 @@
           "name": "New Jersey"
         }
       ],
-      "description": "Paid search management for self-storage operators, covering campaign structure by unit size and vacancy, facility-level radius targeting for multi-site operators, brand defense against aggregators and national operators, call tracking, and offline conversion tracking that reports cost per completed move-in rather than per reservation.",
+      "description": "Paid search management for self-storage operators, covering campaign structure by unit size and vacancy, facility-level radius targeting for multi-site operators, brand defense against aggregators and national operators, call tracking, and offline conversion tracking that reports cost per completed move-in rather than per reservation, and excluding existing tenants from the brand campaign so the account stops paying for the monthly bill-payment searches of people who already rent a unit.",
       "knowsAbout": [
         "Campaign structure by unit size and current vacancy",
         "Facility-level radius targeting for multi-site operators",
         "Brand defense against aggregators and national operators",
+        "Excluding existing tenants from brand campaigns",
+        "Customer list audience exclusions",
+        "Negative keywords for tenant-intent searches",
+        "Search terms report analysis",
         "Offline conversion tracking to completed move-in",
         "Existing customer rate increases and tenant tenure",
         "Economic occupancy versus physical occupancy",
@@ -129,6 +133,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Usually yes. Aggregator sites and national operators bid on independent facility names, so a renter who searched for you by name can land on a competitor's listing instead. Brand keywords are cheap because your quality score on your own name is high. It's defense, not growth, and it should be reported separately so it doesn't flatter the rest of the account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are we paying for clicks from our own tenants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost certainly, if you bid on your facility name and haven't specifically stopped it. Storage tenants visit your website every month for the whole time they rent, because that's where they pay, check gate hours or look up an access code, and most of them get there by searching your name. Those clicks can't become a move-in — the person already has a unit. The leak also grows as the facility fills, since a nearly full site with long stays generates far more bill-paying searches than move-in searches on its own name. The search terms report is where you'll see it. The fixes are negative keywords for pay, login, gate code and move out, a customer list uploaded as an audience exclusion, and a \"Pay my bill\" link obvious enough that tenants stop using Google to find it."
           }
         },
         {
@@ -334,6 +346,41 @@
     number makes a mediocre account look fine, which is the most common way storage accounts hide
     their own problems.</p>
 
+    <h2>A large share of your brand clicks are people who already rent from you</h2>
+    <p>This is the other half of the brand argument, and leaving it out is how the advice above turns
+    into a bill. Storage is unusual in that your current tenants have a reason to visit your website
+    every single month, for the whole time they rent: they pay online. They also look up gate hours,
+    find the access code page, check what they owe, or start a move-out. Most of them get there by
+    typing your facility's name into Google.</p>
+    <p>If you're bidding on your own name, you're buying those clicks. They can never become a
+    move-in, because the person already has a unit. The bigger and longer-tenured your tenant base,
+    the more of this you're paying for, which means the leak grows exactly as the facility succeeds.
+    A nearly full site with long average stays produces far more bill-paying searches than move-in
+    searches on its own name.</p>
+    <p>It doesn't mean stop defending the brand. It means the brand campaign has a second job that
+    nobody assigns it: getting out of the way of people who are already customers. A few things make
+    the difference:</p>
+    <ul>
+      <li><strong>Make paying obvious without Google.</strong> The cheapest fix isn't in the ad
+      account. A clear "Pay my bill" link in the site header, in the move-in email and on the gate
+      code page sends tenants straight there instead of searching for you every month.</li>
+      <li><strong>Negative keywords for tenant intent.</strong> Pay, payment, bill, login, account,
+      gate code, hours, move out, auction. These are the searches of someone who already rents, and
+      none of them belong in a campaign measured on move-ins.</li>
+      <li><strong>Exclude your tenant list.</strong> A customer list uploaded as an audience
+      exclusion is the most direct version of this, and it's the step most accounts skip.</li>
+      <li><strong>Watch Performance Max.</strong> It is already named above as the campaign most
+      likely to absorb brand traffic and report it as new demand; existing tenants are a large part
+      of what it's absorbing.</li>
+      <li><strong>Read the search terms report for it.</strong> Not the keyword report. The search
+      terms are where "facility name pay bill" shows up, and that's the evidence you need before
+      changing anything.</li>
+    </ul>
+    <p>Before cutting anything, check the actual numbers rather than assuming. Some of those searches
+    are a tenant about to rent a second unit, and a few are someone with your name half-remembered
+    who isn't a tenant at all. The search terms report and the move-in data decide it, not a rule of
+    thumb.</p>
+
     <h2>Everyone runs the same promotion</h2>
     <p>First month free, or a dollar, is in nearly every ad in the category. It doesn't differentiate
     you, and it's priced into what renters expect. What does move the decision:</p>
@@ -426,6 +473,7 @@
       <li><strong>Performance Max absorbing brand.</strong> It will happily spend on people already searching your name and report them as new demand.</li>
       <li><strong>Untracked calls.</strong> If the phone is how people rent and the phone isn't tracked, the report is fiction.</li>
       <li><strong>Advertising full sizes.</strong> Paying for clicks on a unit you can't rent is pure loss, and it happens constantly.</li>
+      <li><strong>Paying for your own tenants.</strong> People already renting from you search your name every month to pay the bill. Without negatives and an audience exclusion, the brand campaign buys those clicks.</li>
     </ul>
 
   </div>
@@ -442,6 +490,10 @@
       <div class="faq-item animate-in">
         <button class="faq-q" aria-expanded="false">Should a self-storage facility bid on its own name?<span class="faq-icon" aria-hidden="true"></span></button>
         <div class="faq-a"><div><p>Usually yes. Aggregator sites and national operators bid on independent facility names, so a renter who searched for you by name can land on a competitor's listing instead. Brand keywords are cheap because your quality score on your own name is high. It's defense, not growth, and it should be reported separately so it doesn't flatter the rest of the account.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Are we paying for clicks from our own tenants?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Almost certainly, if you bid on your facility name and haven't specifically stopped it. Storage tenants visit your website every month for the whole time they rent, because that's where they pay, check gate hours or look up an access code, and most of them get there by searching your name. Those clicks can't become a move-in — the person already has a unit. The leak also grows as the facility fills, since a nearly full site with long stays generates far more bill-paying searches than move-in searches on its own name. The search terms report is where you'll see it. The fixes are negative keywords for pay, login, gate code and move out, a customer list uploaded as an audience exclusion, and a "Pay my bill" link obvious enough that tenants stop using Google to find it.</p></div></div>
       </div>
       <div class="faq-item animate-in">
         <button class="faq-q" aria-expanded="false">Can an independent operator compete with Public Storage and Extra Space?<span class="faq-icon" aria-hidden="true"></span></button>
