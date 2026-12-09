@@ -10,8 +10,9 @@ Status values: `approved` · `approved, with caveats` · `needs Yosef's read` ·
 
 ## Approved — his notes shape the page
 
-*Empty. Nothing can be built next week until Yosef answers the question under
-"Waiting on his read" below.*
+*Empty, and it has been since 24 Nov 2026. Nothing can be built until Yosef answers the
+question under "Waiting on his read" below. Three weekly runs (24 Nov, 1 Dec, 8 Dec) have now
+shipped no industry page for this reason.*
 
 ---
 
@@ -112,16 +113,41 @@ to the admissions-process claim rather than in a wall at the bottom.
 
 ## Waiting on his read
 
-**Asked 24 Nov 2026 — home services (HVAC, plumbing, roofing).** Raised once before and still
-unanswered, so asked again with a sharper question rather than a different industry.
+**Asked again 8 Dec 2026 — home services (HVAC, plumbing, roofing). Third attempt, and this
+time the question is deliberately smaller.**
 
-The question is not whether to build the page but what it leads with. For emergency trades the
-Local Services Ads unit sits above everything else on the page and charges per lead rather than
-per click, which makes it the first decision rather than a section near the bottom. So: does he
-want to take on LSA setup and the Google verification that comes with it (background checks,
-licence and insurance documents, the review threshold), or should the page treat LSA as
-something the client arranges and we run Search around? That changes the page's whole shape,
-and it changes what we'd be promising. Record his answer verbatim when it comes.
+The two previous asks (one before 24 Nov, then 24 Nov) both went unanswered. Reading back, the
+likely reason is that they asked the wrong thing. Both led with Local Services Ads — whether we
+take on LSA setup and the Google verification that comes with it (background checks, licence and
+insurance documents, the review threshold), or treat LSA as the client's job and run Search
+around it. That is a scope-of-services decision about the business, not a quick note on an
+industry, so it isn't something he can answer in ten seconds between other work. Asking it a
+third time would almost certainly fail the same way.
+
+So the question asked on 8 Dec is just: **does he want a home services page at all, and if yes,
+one line on what's brutal about the category?** The LSA shape question gets asked separately,
+after there's a yes.
+
+My own take, given to him so he has something to react to: home services looks like the
+strongest unbuilt candidate on the list — it is the one category where someone searching is
+often in an emergency and will call the first firm that answers, which makes speed to answer and
+after-hours coverage matter more than anything in the ad account. That is the same argument the
+addiction treatment and home care pages already make, so the page would have a spine before a
+word is written. The risk is that it is crowded and the per-click prices are high in the trades,
+which is a warning the page should open with rather than hide.
+
+**Nothing can be built until this is answered.** The rule stands: no industry page without his
+notes. 8 Dec shipped no page for exactly that reason.
+
+### Why nothing shipped on 8 Dec 2026
+The Approved section was empty, so the weekly task produced no page, which is the correct
+outcome under this file's own rule rather than a failure. Nothing was invented, and nothing was
+taken from the parked or declined lists.
+
+Also checked while here: four homepage industry cards (Home Services, Professional Services,
+B2B & SaaS, Multi-Location Retail) have no page behind them, but they are plain `<article>`
+elements rather than links, so there are no dead links on the homepage and nothing to repair.
+They stay as they are until the industries behind them are approved.
 
 ## Needs Yosef's read before writing
 
