@@ -335,10 +335,14 @@ and no request-time logic of any kind — it serves every file to everyone who a
 be committed to this repo will change that. Geo-blocking requires something sitting in front of the
 site; see below.
 
-## Blocking countries (requires a DNS move — not yet done)
+## Blocking countries (asked about 9 Dec 2026, decided against)
 
-The ask: block India, Pakistan, South Africa and the Philippines. This cannot be done from this
-repo. It needs Cloudflare in front of GitHub Pages, on the free plan.
+Yosef asked about blocking India, Pakistan, South Africa and the Philippines, then decided the
+DNS move wasn't worth it. **Not a pending task — don't raise it again unless he brings it up.**
+The steps are kept below because the question will probably recur, and because the warning in
+step 3 is the part worth not rediscovering.
+
+It cannot be done from this repo. It needs Cloudflare in front of GitHub Pages, on the free plan.
 
 **Do not attempt a client-side version.** Detecting country in JavaScript means calling a
 third-party geo-IP service on every page load, it is bypassed by turning off JavaScript, and it
