@@ -330,6 +330,67 @@ can't be replicated. For a brochure site with no login and no user data this is 
 ever need those headers back, Cloudflare Pages supports them via a `_headers` file and deploys from
 this same repo.
 
+**Nor can GitHub Pages block visitors by country.** There is no server to configure, no firewall,
+and no request-time logic of any kind — it serves every file to everyone who asks. Nothing that can
+be committed to this repo will change that. Geo-blocking requires something sitting in front of the
+site; see below.
+
+## Blocking countries (requires a DNS move — not yet done)
+
+The ask: block India, Pakistan, South Africa and the Philippines. This cannot be done from this
+repo. It needs Cloudflare in front of GitHub Pages, on the free plan.
+
+**Do not attempt a client-side version.** Detecting country in JavaScript means calling a
+third-party geo-IP service on every page load, it is bypassed by turning off JavaScript, and it
+slows down every visitor including the ones you want. It gives the appearance of a block without
+being one.
+
+### Steps
+
+1. **Record the current DNS first.** At Squarespace, screenshot or copy every record on the domain
+   before touching anything — especially the Google Workspace **MX records**, and any `TXT` records
+   for SPF, DKIM and domain verification.
+2. Create a free Cloudflare account, add `steadygrowthmarketing.com`. Cloudflare scans the existing
+   records and imports what it finds.
+3. **Check the imported records against the list from step 1, line by line, before changing
+   nameservers.** Cloudflare's import is good but not perfect, and a missing MX record means email
+   to `@steadygrowthmarketing.com` silently stops arriving. This is the one step in this process
+   that can do real damage — losing inbound mail is far worse than the spam being blocked.
+4. Change the nameservers at Squarespace to the two Cloudflare gives you. Propagation is usually
+   under an hour.
+5. Set the A records for `@` to the GitHub Pages IPs (listed under "Domain" above) and `www` as a
+   `CNAME` to `yosef-a11y.github.io`, both **proxied** (orange cloud). Proxied is what puts
+   Cloudflare in the request path; grey-cloud records are DNS-only and no rule will apply to them.
+6. SSL/TLS → set encryption mode to **Full**. Not Flexible, which causes redirect loops with
+   GitHub Pages.
+7. Security → WAF → **Custom rules** → Create rule. Name it `Block countries`, action **Block**,
+   expression:
+
+   ```
+   (ip.src.country in {"IN" "PK" "ZA" "PH"})
+   ```
+
+   The free plan allows a handful of custom rules and one rule can list as many countries as you
+   like, so keep them all in this single rule rather than one rule per country.
+
+### Two things to know afterwards
+
+- **Turn Bot Fight Mode OFF** (Security → Bots). It is on by default on the free plan and it is
+  known to challenge legitimate crawlers. Given that only 5 of 28 pages are currently in the Bing
+  index, throttling crawlers is the last thing this site can afford. Country blocking itself is
+  safe for SEO — Googlebot and Bingbot crawl from US ranges, not from the blocked countries.
+- **A VPN defeats it.** Country rules cut automated and casual traffic sharply; they do not stop
+  anyone who decides to get around them.
+
+### If the real goal is spam inquiries rather than traffic
+
+Worth knowing before moving DNS: blocking the whole site is the heaviest available tool. If the
+problem is junk submissions through the contact form rather than the traffic itself, the form is a
+narrower place to fix it — Web3Forms supports a captcha in addition to the `botcheck` honeypot
+already in place, and a Gmail filter costs nothing and risks nothing. The trade-off is that a
+captcha adds friction to a lead form, which has its own cost on an agency site. Not changed
+without a decision either way.
+
 ## Before going live
 
 - [x] Enable Pages with the GitHub Actions source
