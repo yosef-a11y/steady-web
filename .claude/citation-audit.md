@@ -93,3 +93,55 @@ Directories (Clutch, DesignRush) rank for the local query. That is relevant to
   real impression data rather than from coverage grepping.
 - **Profiles for `sameAs`** — any directory, association or professional
   listing that genuinely exists. None will be invented.
+
+---
+
+## 2026-12-09 — third run
+
+### Index coverage: 5 of 28 pages
+
+| Date | In index | Pages on site | Share |
+| --- | --- | --- | --- |
+| 22 Nov 2026 | 2 | 22 | 9% |
+| 26 Nov 2026 | 3 | 26 | 12% |
+| 9 Dec 2026 | 5 | 28 | 18% |
+
+A domain-restricted query now surfaces:
+
+- `/`
+- `/google-ads-agency-new-jersey/`
+- `/growth-marketing-consultant/`
+- `/amazon-ads-management/` *(new since 26 Nov)*
+- `/performance-max-for-ecommerce/` *(new since 26 Nov)*
+
+The direction is right and the rate is poor. Two pages entered the index in
+roughly two weeks while four pages were published in the same period, so in
+absolute terms the gap between what exists and what is reachable is still
+widening.
+
+### The storage cluster is absent
+
+A topical probe for self-storage Google Ads returned nothing from the domain,
+on a query where four of our pages are directly on topic. Every result came
+from trade publications and storage software vendors. That cluster is the
+largest on the site by page count and it is not competing at all in this
+index, which means it cannot be cited by an answer engine that reads it.
+
+### The fabricated figures did not resurface
+
+A probe aimed squarely at the old cached claims — clients served, average
+ROAS — surfaced nothing from the domain. That is not proof the cache has
+cleared, because the query shape differs from the one that found them on
+22 Nov, but it is the first probe since then that did not reproduce them.
+Re-check with the original query shape next run before calling it resolved.
+
+### Conclusion is unchanged
+
+Publishing is not the constraint. 28 pages and 63,000 words exist; 5 are
+reachable in the index ChatGPT's search reads. Every lever available from
+inside the repo has now been pulled: IndexNow on every deploy (and the
+multi-commit bug in it fixed on 7 Dec, which had been silently skipping
+submissions), honest `lastmod` dates, clean structured data on every page,
+`llms.txt`, internal linking. **Bing Webmaster Tools verification remains the
+one lever that is not ours to pull**, and it has been outstanding since
+22 Nov.
