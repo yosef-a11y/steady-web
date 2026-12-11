@@ -91,7 +91,7 @@
       "provider": {
         "@id": "https://steadygrowthmarketing.com/#org"
       },
-      "description": "Paid search and paid social management for ABA therapy and behavioral health providers, covering family intake campaigns, BCBA and RBT recruitment campaigns, compliant conversion tracking, and reporting on clients who reach start of care.",
+      "description": "Paid search and paid social management for ABA therapy and behavioral health providers, covering family intake campaigns, BCBA and RBT recruitment campaigns, compliant conversion tracking, and reporting on clients who reach start of care. Account build also accounts for Google listing Health as a sensitive interest category, which bars advertiser-curated audiences (your data segments, Customer Match, lookalike segments and audience expansion) while leaving predefined Google audiences available, can stop Demand Gen campaigns serving at all, and excludes content directed at healthcare professionals in their professional capacity, so BCBA and RBT recruiting campaigns are not under the same constraints as family-facing intake campaigns.",
       "knowsAbout": [
         "Verification of benefits and prior authorization in ABA intake",
         "Offline conversion import for start of care",
@@ -104,7 +104,12 @@
         "Single-case agreements and out-of-network inquiries",
         "Capacity-constrained providers and waitlist advertising",
         "Budget allocation between client acquisition and clinician recruiting",
-        "Pre-diagnosis and evaluation-stage search traffic"
+        "Pre-diagnosis and evaluation-stage search traffic",
+        "Personalized advertising policy and sensitive interest categories",
+        "Advertiser-curated audience restrictions for health advertisers",
+        "Predefined Google audiences",
+        "Demand Gen serving restrictions in sensitive categories",
+        "Healthcare professional professional-capacity exclusion"
       ],
       "areaServed": [
         {
@@ -127,7 +132,23 @@
           "name": "Can ABA providers run Google Ads, given health privacy rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Google restricts personalized advertising based on health conditions, which rules out remarketing audiences built on health status and means conversion tracking shouldn't transmit diagnostic or identifying information. Search campaigns targeting what families are actively looking for remain fully available."
+            "text": "Yes. Health is one of Google's sensitive interest categories, and advertisers promoting services in a sensitive interest category can't use advertiser-curated audiences — your data segments (remarketing), Customer Match, lookalike segments and audience expansion all go together. Google's own predefined audiences, such as in-market and affinity segments, stay available, because the sensitive signals are excluded from them by design. Conversion tracking also shouldn't transmit personally identifying information to Google. Search campaigns targeting what families are actively looking for remain fully available, which is where most of the value is anyway."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why isn't our Demand Gen campaign spending anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often the sensitive interest category, not the budget or the bids. Google's policy page notes that Demand Gen campaigns use advertiser-curated audiences by default and may be restricted from serving when the advertiser promotes services in a sensitive interest category, which Health is. The campaign can look live and approved and still deliver almost nothing. It's worth checking before rebuilding creative or raising bids, since neither will fix it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the health restrictions apply to our BCBA and RBT hiring ads too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally not, and this is worth knowing because it changes what the recruiting account can do. In May 2025 Google updated the Health sensitive interest category to clarify that it excludes content directed at healthcare professionals in their professional capacity. Ads aimed at BCBAs and RBTs about working for you are directed at professionals in that capacity; ads aimed at families seeking services are not. So the hiring account can reasonably use audience tools the intake account can't — another reason to keep the two apart. Google was explicit that this doesn't change the underlying prohibition on targeting people by sensitive health conditions, so it's a carve-out about who the content addresses rather than a general relaxation."
           }
         },
         {
@@ -451,13 +472,62 @@
     bid like a ready family or negated away entirely.</p>
 
     <h2>What Google's health rules mean in practice</h2>
-    <p>Google restricts personalized advertising based on health conditions. That has a few practical effects on how an ABA account gets built:</p>
+    <p>Two different Google policies get confused here, and a disapproval can cite either. The
+    Healthcare and Medicines policy governs what may be advertised at all. The one that shapes how
+    an ABA account is built is the <strong>personalized advertising policy</strong>, which lists
+    Health among its sensitive interest categories.</p>
+    <p>The consequence is specific and larger than most providers expect. In Google's words,
+    advertisers promoting products and services in a sensitive interest category "are unable to use
+    advertiser-curated audiences." That is not a restriction on one audience type. It covers the
+    whole family of audiences you build yourself:</p>
     <ul>
-      <li><strong>No remarketing lists based on health status.</strong> You can't build an audience of people who visited your autism services page and target them as such.</li>
-      <li><strong>Watch what your tracking sends.</strong> Conversion data, form fields and page paths shouldn't carry diagnostic or identifying health information. It's worth auditing what your tag actually transmits.</li>
-      <li><strong>Watch the ad copy.</strong> Language implying you know someone's condition can get disapproved.</li>
+      <li><strong>Your data segments</strong> &mdash; what used to be called remarketing. You can't
+      retarget people who visited your services pages.</li>
+      <li><strong>Customer Match.</strong> No uploading a list.</li>
+      <li><strong>Lookalike segments and audience expansion.</strong> Both are built from the
+      audiences above, so both go with them.</li>
     </ul>
-    <p>None of this prevents you from advertising. It shapes how the account is set up, and it's easier to get right the first time.</p>
+    <p>What still works is Google's own predefined audiences &mdash; in-market and affinity segments,
+    demographics, life events, location &mdash; because, as the policy puts it, "the sensitive user
+    signals are automatically excluded from them."</p>
+    <p>Two traps follow from this that are easy to walk into:</p>
+    <ul>
+      <li><strong>Demand Gen may simply not serve.</strong> Google's policy page notes that Demand
+      Gen campaigns use advertiser-curated audiences by default, and so "may be restricted from
+      serving" for advertisers in a sensitive interest category. A campaign can be live, approved and
+      quietly delivering nothing.</li>
+      <li><strong>Custom segments pointing at your services pages are limited too.</strong> Where the
+      creative or the landing page is sensitive, custom segment audiences serve only in Display, to
+      non-sensitive audiences or contextually, and aren't eligible elsewhere.</li>
+    </ul>
+    <p>Separately, and regardless of category, personally identifiable information must not reach
+    Google through your tags or feeds. Worth auditing what the tag actually transmits: form field
+    values, query strings and page paths that name a condition or identify a person are the usual
+    way this goes wrong without anyone deciding to do it.</p>
+
+    <h3>Your hiring campaigns are probably not in the same category</h3>
+    <p>This is the part most providers don't know, and it changes what the recruiting account can
+    do. In May 2025 Google updated the Health sensitive interest category to clarify the exclusion of
+    "content directed at healthcare professionals in their professional capacity."</p>
+    <p>Ads aimed at BCBAs and RBTs about working for you are directed at healthcare professionals in
+    their professional capacity. Client intake ads aimed at families are not. So the two accounts
+    aren't working under the same constraints, and a hiring campaign can reasonably use audience
+    tools that the intake campaign cannot &mdash; which is one more argument for
+    <a href="/bcba-rbt-recruiting-ads/">keeping hiring and client campaigns in separate
+    campaigns</a> rather than one account doing both.</p>
+    <p>Google was explicit that this clarification "does not change the existing policy prohibiting
+    targeting users based on sensitive health conditions." The carve-out is about who the content is
+    directed at, not a general relaxation.</p>
+
+    <h3>If an ad does get flagged</h3>
+    <p>Google gives three routes: remove advertiser-curated audiences from the targeting settings
+    (checking ad groups, asset groups and campaigns, since one is often missed), edit the content on
+    the site or in the ad so it no longer falls under the policy, or appeal if you believe it doesn't
+    apply. Leaving violations unfixed is what eventually puts the account itself at risk.</p>
+    <p>None of this prevents an ABA provider from advertising. It decides how the account is built,
+    and it's much easier to get right at the start than to unpick later. These rules also move &mdash;
+    the professional-capacity clarification is recent &mdash; so the current text on Google's
+    personalized advertising policy page is the thing to check before relying on any of it.</p>
 
     <h2>The search terms are not the ones you'd guess</h2>
     <p>"ABA therapy" looks like the obvious keyword and is one of the worst buys in the account. It collects
@@ -517,7 +587,15 @@
     <div class="faq-list" id="faqList">
       <div class="faq-item animate-in">
         <button class="faq-q" aria-expanded="false">Can ABA providers run Google Ads, given health privacy rules?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><div><p>Yes. Google restricts personalized advertising based on health conditions, which rules out remarketing audiences built on health status and means conversion tracking shouldn't transmit diagnostic or identifying information. Search campaigns targeting what families are actively looking for remain fully available.</p></div></div>
+        <div class="faq-a"><div><p>Yes. Health is one of Google's sensitive interest categories, and advertisers promoting services in a sensitive interest category can't use advertiser-curated audiences — your data segments (remarketing), Customer Match, lookalike segments and audience expansion all go together. Google's own predefined audiences, such as in-market and affinity segments, stay available, because the sensitive signals are excluded from them by design. Conversion tracking also shouldn't transmit personally identifying information to Google. Search campaigns targeting what families are actively looking for remain fully available, which is where most of the value is anyway.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Why isn't our Demand Gen campaign spending anything?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Often the sensitive interest category, not the budget or the bids. Google's policy page notes that Demand Gen campaigns use advertiser-curated audiences by default and may be restricted from serving when the advertiser promotes services in a sensitive interest category, which Health is. The campaign can look live and approved and still deliver almost nothing. It's worth checking before rebuilding creative or raising bids, since neither will fix it.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Do the health restrictions apply to our BCBA and RBT hiring ads too?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Generally not, and this is worth knowing because it changes what the recruiting account can do. In May 2025 Google updated the Health sensitive interest category to clarify that it excludes content directed at healthcare professionals in their professional capacity. Ads aimed at BCBAs and RBTs about working for you are directed at professionals in that capacity; ads aimed at families seeking services are not. So the hiring account can reasonably use audience tools the intake account can't — another reason to keep the two apart. Google was explicit that this doesn't change the underlying prohibition on targeting people by sensitive health conditions, so it's a carve-out about who the content addresses rather than a general relaxation.</p></div></div>
       </div>
       <div class="faq-item animate-in">
         <button class="faq-q" aria-expanded="false">What should an ABA provider measure?<span class="faq-icon" aria-hidden="true"></span></button>
