@@ -291,13 +291,36 @@ impressions, converting 0.2%. Titles and descriptions were rewritten in Phase 1 
 reason. Keep titles at 60 rendered characters or fewer — count the decoded length, since
 `&amp;` is one character on screen and five in the file.
 
-**The biggest winnable gap is pricing.** `/google-ads-management-cost/` sits at position 66
-against ~400 impressions of pricing queries and is the thinnest page on the site. It cannot
+**The biggest winnable gap is pricing.** `/google-ads-management-cost/` sat at position 66
+against ~400 impressions of pricing queries and was the thinnest page on the site. It cannot
 win those queries without a published fee or range, and we do not invent numbers. Open
 question for Yosef.
 
+> **Partly addressed since, and this note is otherwise stale — don't re-derive from it.**
+> As of 13 Dec 2026 the page is 2,693 words, not the thinnest on the site, and it does carry
+> figures: industry-typical ranges for the three fee models, plus a stated floor of roughly
+> $3,000 a month in ad spend below which we say so. What it still doesn't publish is our own
+> fee, per the standing "no pricing on the site, build it around the models" rule, and the
+> "How we price it" section says we quote after the audit. Whether position 66 moved is
+> unknown — there has been no Search Console pull since 10 Nov 2026, and there is no
+> first-party Search Console connector available to this session to get one.
+
 **Keep `sitemap.xml` lastmod honest.** It had drifted up to a month stale on 15 of 16 URLs
 because content work never touched it. Derive it from the file's real git commit date.
+
+## Why the site isn't producing clients, and what the SERPs actually look like
+
+Checked 13 Dec 2026. Head commercial queries are not winnable with content, because the pages
+that rank for them are not agency pages. "google ads agency new jersey" returns directories —
+Clutch across seven paginated URLs, Upwork, TechBehemoths, Semrush Agency Partners.
+"ecommerce ppc agency" returns fifteen-year-old agency domains: WebFX, Logical Position,
+Thrive, HawkSEM. Steady Growth appears on neither.
+
+Roughly 16 of the 29 pages serve informational, practitioner intent and about 8 serve
+commercial intent, and every page the weekly triggers have added recently is in the
+informational column. The full argument, the evidence, what to do instead, and ready-to-paste
+directory listing copy are in . Read that before planning more
+content work.
 
 ## SEO and AI discoverability
 
