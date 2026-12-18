@@ -246,74 +246,107 @@ Common edits:
 - **FAQ** — questions live in `#faq`. If you add or change one, mirror it in the `FAQPage` JSON-LD
   block in `<head>` so the structured data stays accurate.
 
-## What Search Console actually says (pulled 10 Nov 2026)
+## What Search Console actually says (pulled 18 Dec 2026, 16 months)
 
-Decisions and findings from the first real traffic data, so nobody re-derives them.
+Replaces the 10 Nov 2026 pull, which was partial and whose pricing-page note had already gone
+stale and cost a session's time. Keep this section current; do not reason from older numbers.
 
-**We do not sell SEO.** Yosef, 10 Nov 2026. The Google Business Profile pulls a large local
-SEO cluster — "seo ocean county" alone was 1,259 impressions at position 4.9, plus Lakewood,
-Manahawkin and Monmouth County variants. **Do not build pages for any of it.** It looks like
-free money in the query report and it is not a service this business offers.
+**Totals:** 213 clicks, 55.1K impressions, 0.4% CTR, average position 8.6, over 16 months.
+That is roughly 13 clicks a month. 29 pages indexed, 2 not indexed ("Page with redirect").
 
-**The Business Profile link is settled — don't raise it again.** Yosef updated it on 10 Nov
-2026 to `https://steadygrowthmarketing.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp`.
-Correcting the brief and an earlier note here: it was **already on the apex domain**, so there
-was never a redirect hop to remove. The only change was the UTMs. From 10 Nov 2026, GBP traffic
-lands in GA4 as `google / organic` with campaign `gbp` instead of its own `business+profile`
-bucket — so expect a discontinuity in channel reporting at that date rather than a traffic
-change.
+### Most of the impressions are the Business Profile, not the website
 
-**The homepage states no review count, deliberately.** Yosef removed the wording on 30 Nov
-2026 — the hero had said "& thirteen more reviews" and the line above the wall had said "23
-reviews ... No fours, no threes." The hero figure had gone stale once before, which is why a
-verification check existed for it at all. If a number ever goes back, it has to be one
-someone actually counted against the Google Business Profile, and an undercount is the safe
-direction; claiming more than the profile shows is the kind of thing that got the old
-fabricated stats removed. Verification now asserts the absence instead: it fails if either
-line states a figure again.
+39.8K of the 55.1K impressions belong to the GBP homepage URL at position ~2, against "google
+ads" (13.6K), "meta ads" (9.6K), "ads" (4.3K) and "google ads agency" (2.8K) — all with zero
+clicks. Those are map-pack impressions from people looking for Google's own product. **Ignore
+them as a KPI.** The real website figure is the ~160 clicks across the pages below.
 
-**Three reviews on the site aren't in the Business Profile export.** Steven Loeb (Quality
-Bath), Jack Richter (Bodno) and Kennard Hugo (Rosewood Recovery) don't appear in the 12 Nov
-2026 GBP pull. Most likely they came from email or another platform, or the export was
-partial. Left in place: they're real client reviews either way, and the cards carry company
-names rather than claiming Google as the source. Only the four newest cards say "Google
-review", and all four are in the export. **Updated 18 Dec 2026:** Yosef supplied company
-names for three of those four — Akiva Silverstein is The Chimney Shop, Tzvi Fischer is
-KindCare ABA, Yeshaya Fink is Mayflowers Supported Living — so their homepage cards now
-show the company like every other card, and their pull-quotes show company and Google
-provenance together, matching the house pattern. Only Meyer G still reads "Google review"
-alone, because no company name was given for him. Capitalisation was not verifiable by
-search but Yosef confirmed all three on 18 Dec 2026, so KindCare ABA is correct as written
-and Meyer G is deliberately left without a company. Settled — do not re-raise either. If it turns out those three aren't on Google, the
-section strapline is the line to revisit.
+### The pricing page is the single best thing on this site
 
-**The impression count is mostly not the website.** ~16,700 of the impressions come from the
-Business Profile listing against queries like "google ads" and "meta ads" at position 1.0 with
-no clicks — people looking for ads.google.com who got the map pack. Ignore it as a KPI. Real
-organic traffic to the site is the ~41 clicks across the pages below.
+`/google-ads-management-cost/` has 21 clicks from 2,403 impressions at average position **49.6**.
+The detail is what matters:
 
-**The problem is snippets, not rankings.** Several pages rank and collect nothing. The worst
-is `/growth-marketing-consultant/`: position 4.7 on "growth marketing consultant" across 1,944
-impressions, converting 0.2%. Titles and descriptions were rewritten in Phase 1 for that
-reason. Keep titles at 60 rendered characters or fewer — count the decoded length, since
-`&amp;` is one character on screen and five in the file.
+| Query | Impr | Pos | CTR |
+| --- | --- | --- | --- |
+| google ads management fee | 189 | 43.6 | **7.41%** |
+| google ads management cost | 374 | 46.6 | 1.60% |
+| google ads management pricing | 871 | 51.2 | 0% |
 
-**The biggest winnable gap is pricing.** `/google-ads-management-cost/` sat at position 66
-against ~400 impressions of pricing queries and was the thinnest page on the site. It cannot
-win those queries without a published fee or range, and we do not invent numbers. Open
-question for Yosef.
+A **7.4% click-through rate from position 43** is the most interesting number in the whole
+dataset. That is page-one CTR earned from page five. Add the long tail — adwords management
+fee/fees/cost/price, google ads agency pricing, fixed-price and flat-fee variants, "how much to
+charge for google ads management" — and the pricing cluster is roughly 2,000 impressions of
+buyer-intent search, nearly all stranded at positions 40 to 70.
 
-> **Partly addressed since, and this note is otherwise stale — don't re-derive from it.**
-> As of 13 Dec 2026 the page is 2,693 words, not the thinnest on the site, and it does carry
-> figures: industry-typical ranges for the three fee models, plus a stated floor of roughly
-> $3,000 a month in ad spend below which we say so. What it still doesn't publish is our own
-> fee, per the standing "no pricing on the site, build it around the models" rule, and the
-> "How we price it" section says we quote after the audit. Whether position 66 moved is
-> unknown — there has been no Search Console pull since 10 Nov 2026, and there is no
-> first-party Search Console connector available to this session to get one.
+**This is an authority problem, not a content or snippet problem.** The page is already 2,693
+words, covers all three fee models, and is the most internally-linked page on the site at 15
+inbound links. The snippet demonstrably works. What it lacks is external authority, which is
+exactly what `.claude/seo-to-clients.md` is about. If this page reaches page one it changes the
+site's output more than any new page could.
 
-**Keep `sitemap.xml` lastmod honest.** It had drifted up to a month stale on 15 of 16 URLs
-because content work never touched it. Derive it from the file's real git commit date.
+### Three places the supplied analysis is wrong
+
+Worth recording so nobody re-derives them.
+
+1. **The "near page 1, worth targeting" NJ queries are mostly map-pack, not organic.** "google
+   ads agency nj" (507 impr, pos 5.2), "google ads agency monmouth county" (94, pos 1.01),
+   "adwords consultant new jersey" (207, pos 5.5), "google ads management services nj" (192,
+   pos 6.8) and similar total roughly 1,600 impressions at positions 1 to 7 with **zero clicks
+   between them**. Organic results at position 5 do not return zero clicks across 500
+   impressions. They sit in the same position band as "google ads" at 1.04, they behave like the
+   GBP rows, and map impressions end in calls and directions rather than site visits. Do not
+   treat these as organic rankings waiting for an on-page tweak.
+2. **The Amazon page's position 10.6 is an artifact.** 290 of its 382 impressions come from two
+   machine-shaped queries, "evaluate the ecommerce company amazon ads on catalog management" and
+   the "channel management" variant. Those are not human searches. The page's real impression
+   base is under 100, so its zero clicks are not a snippet failure and there is nothing to fix.
+3. **The "growth marketing consultant" numbers do not reconcile.** The query shows 3,372
+   impressions at position 8.9; the page shows 2,193 at position 24.1. A query cannot have more
+   impressions than the page it supposedly ranks with, so those impressions are split across
+   URLs — the consultant page is probably at ~24 and the homepage or GBP carries the rest.
+   Rewriting that page's title may not touch the query at all. Get query-by-page data before
+   acting on it.
+
+### The country data supports the geo-block instinct
+
+| Country | Clicks | Impr | CTR |
+| --- | --- | --- | --- |
+| United States | 112 | 50,696 | 0.22% |
+| India | 52 | 239 | **21.76%** |
+| Pakistan | 12 | 141 | 8.51% |
+| South Africa | 8 | 62 | 12.90% |
+| Philippines | 4 | 131 | 3.05% |
+
+Those four countries are **76 of 213 clicks, over a third of everything**, on 573 impressions.
+A 21.8% CTR on 239 impressions is not buyer behaviour; it is people searching for the site
+specifically — job seekers, competitors, or outreach lists. Yosef asked on 9 Dec to block
+exactly these four countries and was talked through why the DNS move was heavy; he then dropped
+it. The data says the instinct was right. `README.md` keeps that decision recorded as declined,
+and this is the evidence if it is ever revisited.
+
+### Everything else
+
+- **Industry pages sit at positions 45 to 65** — home care (755 impr, pos 48.9), multifamily
+  (686, pos 53.1), self-storage (332, pos 48.4), law firms (296, pos 62.3), addiction treatment
+  (198, pos 61.4). They earn impressions and no clicks, consistent with the practitioner-intent
+  finding in `.claude/seo-to-clients.md`.
+- **The average position jump to 25-33 in Nov-Dec is new pages entering at deep positions**, not
+  a ranking drop. Clicks are at their highest in the same months.
+- **www and non-www both receive impressions** (33 clicks on www, 63 on the apex). Canonicals all
+  point at the apex and verification enforces it, and the 2 "Page with redirect" URLs are
+  probably the www versions behaving correctly. **Not verified from inside this session** — the
+  sandbox blocks requests to the live domain, so a `curl` of either host returns nothing. Check
+  it from a browser before treating it as a problem.
+- **Fragment URLs** (`/#services`, `/#about`) appear as separate rows from homepage sitelinks.
+  Harmless.
+- **The GBP website field is messy** — three homepage UTM variants exist, one malformed with a
+  second URL pasted inside `utm_campaign`, and `utm_medium=business profile` contains a space.
+  Worth fixing in the Business Profile to one clean URL. That is Yosef's to do.
+- **We do not sell SEO.** The local SEO cluster ("seo ocean county" 1,267 impr at pos 4.9, "seo
+  company in lakewood" 520 at pos 1, "seo manahawkin nj", "seo toms river") still ranks and is
+  still not a service. Do not build pages for it.
+- **Keep titles at 60 rendered characters or fewer**, counting decoded length, since `&amp;` is
+  one character on screen and five in the file. All 31 pages currently comply.
 
 ## Why the site isn't producing clients, and what the SERPs actually look like
 
