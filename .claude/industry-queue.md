@@ -10,9 +10,11 @@ Status values: `approved` · `approved, with caveats` · `needs Yosef's read` ·
 
 ## Approved — his notes shape the page
 
-*Empty, and it has been since 24 Nov 2026. Nothing can be built until Yosef answers the
-question under "Waiting on his read" below. Three weekly runs (24 Nov, 1 Dec, 8 Dec) have now
-shipped no industry page for this reason.*
+*Empty, and it has been since 24 Nov 2026. **Four** weekly runs — 24 Nov, 1 Dec, 8 Dec and
+15 Dec — have now shipped no industry page. Past a month this stops being a queue that is
+temporarily empty and becomes an automation that fires every week and cannot do anything.
+The thing to raise with Yosef is no longer "which industry next"; see the note at the end of
+this file.*
 
 ---
 
@@ -190,3 +192,38 @@ Everything in `.claude/skills/_shared/landing-page-psychology.md` applies, plus:
 - **Never invent figures.** No CPCs, no budgets, no conversion rates, no client counts.
   Where a number would help, describe the mechanism instead.
 - Minimum 900 words of real prose, or pick something else.
+
+---
+
+## The question that should be asked instead (18 Dec 2026)
+
+Three successive attempts to get a read on home services went unanswered: before 24 Nov, on
+24 Nov, and on 8 Dec, the last one deliberately shrunk to "do you want the page at all, and
+one line on what's brutal about it". A fourth ask in the same shape is not a plan.
+
+Two things changed meanwhile and they point the same way:
+
+1. **The trigger has fired four times and produced nothing.** That is a month of a weekly
+   automation running into a locked door. Asking the same question again does not unlock it.
+2. **Industry pages may not be the path to clients anyway.** The SERP work recorded in
+   `seo-to-clients.md` (13 Dec) found head commercial queries owned by directories (Clutch,
+   Upwork, TechBehemoths) and by long-established agency domains (WebFX, Logical Position,
+   Thrive). Roughly 16 of 29 pages serve practitioner intent rather than buyer intent, and
+   29 pages have produced about 41 organic clicks a month. One more industry page lands in
+   the practitioner column.
+
+So the thing to put to Yosef is not "which industry next". It is whether this trigger should
+exist in its current form:
+
+- **Unblock it** by giving a read on one industry, and it runs as designed.
+- **Repoint it** at commercial intent. The 15 Dec e-commerce work showed that shape is
+  winnable: "ecommerce ppc agency" is owned by WebFX and Logical Position, but "ecommerce ppc
+  consultant" has no agency domains on page one at all, only Upwork and Fiverr listings and a
+  free Google Sites page. Consultant-shaped terms are open where agency-shaped ones are not,
+  and the one page already ranking well, growth-marketing-consultant at position 4.7, is
+  consultant-shaped.
+- **Pause or retire it** and spend the slot on the directory and Business Profile work in
+  `seo-to-clients.md`, which is finite, mostly one-off, and aimed where buyers actually are.
+
+Not decided here. It is his automation and his business. But it should stop firing into
+nothing every Tuesday while nobody notices.
