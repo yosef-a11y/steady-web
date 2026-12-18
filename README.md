@@ -282,8 +282,9 @@ names for three of those four — Akiva Silverstein is The Chimney Shop, Tzvi Fi
 KindCare ABA, Yeshaya Fink is Mayflowers Supported Living — so their homepage cards now
 show the company like every other card, and their pull-quotes show company and Google
 provenance together, matching the house pattern. Only Meyer G still reads "Google review"
-alone, because no company name was given for him. Capitalisation of the three names was
-not verifiable by search and may need correcting. If it turns out those three aren't on Google, the
+alone, because no company name was given for him. Capitalisation was not verifiable by
+search but Yosef confirmed all three on 18 Dec 2026, so KindCare ABA is correct as written
+and Meyer G is deliberately left without a company. Settled — do not re-raise either. If it turns out those three aren't on Google, the
 section strapline is the line to revisit.
 
 **The impression count is mostly not the website.** ~16,700 of the impressions come from the
