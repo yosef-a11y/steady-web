@@ -67,6 +67,31 @@ in clients.
 
 ### 1. Get listed in the directories that already own the SERP
 
+**Start with Clutch and only Clutch.** It occupied seven of the page-one URLs for "google ads
+agency new jersey", which is more than every other directory combined. Doing one properly beats
+five half-finished.
+
+Verified 18 Dec 2026 from Clutch's own help centre:
+
+- The profile is created at **clutch.co/get-listed**, in three steps: pick a tier, sign in with
+  LinkedIn, Google or a company email, then complete the profile. It goes to Clutch for review
+  before it publishes.
+- **Basic is the free tier.** Verified is a paid tier (listed at $499/year as of Nov 2026) and
+  adds a badge, higher placement and a followed link from directory pages. Start on Basic; the
+  paid tier is only worth considering once the free profile has reviews on it.
+- **Reviews are a separate step and they are the whole point.** Clutch verifies them by
+  interviewing the client, so these are not the kind you collect by emailing a link. Clients
+  have to agree to a short call or a verified form. Sources disagree on whether three reviews
+  are required to be listed; Clutch's own help centre does not state a threshold.
+
+So the sequence is: create the Basic profile with the copy below, then ask two or three clients
+who have already left a review elsewhere to do a Clutch one. The profile without reviews ranks
+nowhere; that is the step that does the work.
+
+**The other directories** — UpCity, TechBehemoths, DesignRush, Semrush Agency Partners — are
+worth doing after Clutch. Their signup flows were not verified here, so check each one's own
+terms rather than assuming they work the same way.
+
 This is the highest-leverage action available and it is not content work. Clutch, UpCity,
 TechBehemoths, DesignRush and Semrush Agency Partners are already ranking on page one for the
 queries a New Jersey business types when looking to hire. Being listed gets three things at once:
