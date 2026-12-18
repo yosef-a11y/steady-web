@@ -277,7 +277,13 @@ Bath), Jack Richter (Bodno) and Kennard Hugo (Rosewood Recovery) don't appear in
 2026 GBP pull. Most likely they came from email or another platform, or the export was
 partial. Left in place: they're real client reviews either way, and the cards carry company
 names rather than claiming Google as the source. Only the four newest cards say "Google
-review", and all four are in the export. If it turns out those three aren't on Google, the
+review", and all four are in the export. **Updated 18 Dec 2026:** Yosef supplied company
+names for three of those four — Akiva Silverstein is The Chimney Shop, Tzvi Fischer is
+KindCare ABA, Yeshaya Fink is Mayflowers Supported Living — so their homepage cards now
+show the company like every other card, and their pull-quotes show company and Google
+provenance together, matching the house pattern. Only Meyer G still reads "Google review"
+alone, because no company name was given for him. Capitalisation of the three names was
+not verifiable by search and may need correcting. If it turns out those three aren't on Google, the
 section strapline is the line to revisit.
 
 **The impression count is mostly not the website.** ~16,700 of the impressions come from the
