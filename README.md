@@ -324,6 +324,37 @@ exactly these four countries and was talked through why the DNS move was heavy; 
 it. The data says the instinct was right. `README.md` keeps that decision recorded as declined,
 and this is the evidence if it is ever revisited.
 
+### The e-commerce cluster has earned nothing, and part of it never will
+
+Seven pages, roughly 14,000 words, **1,097 impressions and zero clicks in 16 months**:
+
+| Page | Impr | Pos | Clicks |
+| --- | --- | --- | --- |
+| `/amazon-ads-management/` | 382 | 10.6 | 0 |
+| `/google-merchant-center-disapproved-products/` | 366 | 40.0 | 0 |
+| `/performance-max-for-ecommerce/` | 132 | 52.7 | 0 |
+| `/google-ads-for-shopify-stores/` | 119 | 35.8 | 0 |
+| `/ecommerce-ppc-agency/` | 91 | 39.8 | 0 |
+| `/subscription-ecommerce-ppc/` | 7 | 25.0 | 0 |
+| `/high-aov-ecommerce-ppc/` | — | — | no impressions yet |
+
+Two of those rows are already explained above: the Amazon figure is 290 impressions of
+machine-shaped queries, and the whole cluster serves practitioner intent rather than buyer
+intent.
+
+**The Merchant Center page is structurally capped and should not be worked on again.** Its head
+query, "google merchant center disapproved products" (138 impressions, position 53), was checked
+directly on 21 Dec 2026: **17 of the 18 results on page one are `support.google.com/merchants/`
+pages**, and the eighteenth is Shopify's own help documentation. It is Google's own product
+documentation for a problem inside Google's own product. A 2,460-word agency page does not
+displace that, which is also why it takes zero clicks at position 40 while the pricing page takes
+7.4% at position 43 — people click Google's docs. Note this before anyone proposes "stronger
+content" for it.
+
+The practical rule this implies: **before investing in a page, look at who owns page one for its
+head query.** Where that is the platform's own documentation, the ceiling is set regardless of
+how good the page is.
+
 ### Everything else
 
 - **Industry pages sit at positions 45 to 65** — home care (755 impr, pos 48.9), multifamily
