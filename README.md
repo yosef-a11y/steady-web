@@ -379,6 +379,45 @@ how good the page is.
 - **Keep titles at 60 rendered characters or fewer**, counting decoded length, since `&amp;` is
   one character on screen and five in the file. All 31 pages currently comply.
 
+## The five weekly content triggers are PAUSED (22 Dec 2026)
+
+Yosef paused them on 22 Dec after seeing the 16-month Search Console data. **Do not re-enable
+them without asking him.** They are paused, not deleted, so each keeps its prompt and history.
+
+| Trigger | Day | ID |
+| --- | --- | --- |
+| Weekly industry page | Tue | `trig_013QzJeEVWRb39brjuKb1aGX` |
+| Weekly SEO/GEO — e-commerce | Mon | `trig_01RkQYL1R2CXfBzbC7S8wXv7` |
+| Weekly SEO/GEO — self-storage | Wed | `trig_01PKtJv8WEe4pRuRjmMZrsag` |
+| Weekly SEO/GEO — nonprofits | Thu | `trig_01RSDR3kABmpU7835wM5fhSE` |
+| Weekly SEO/GEO — ABA | Fri | `trig_01JoUJ7CfRCissF6mjDiLToQ` |
+
+**Why.** Of 213 clicks in 16 months, 193 came from three places: the homepage (96), the Google
+Business Profile (76) and `/google-ads-management-cost/` (21). The other 25 pages produced about
+five clicks between them. The industry pages hold 2,267 impressions and zero clicks; the
+e-commerce cluster 1,097 and zero. They sit at positions 45 to 65, where expected click-through
+is around 0.1%, so the zeros are what those positions predict rather than a content defect.
+Another page lands in the same place.
+
+**What this is not.** It is not a judgement that the pages are badly written, and it does not
+mean content is worthless — it means the binding constraint is domain authority, not pages, and
+writing more cannot reach it. The pricing page proves the other half: a 7.4% click-through rate
+from position 43 shows intent beats depth when the query is commercial and nothing stronger owns
+the page. It needs authority to climb, not more words.
+
+**What replaces them.** Nothing automated. The work that would move things is in
+`.claude/seo-to-clients.md` — the Clutch listing and client reviews for authority — plus the
+Business Profile, which already ranks first locally and whose calls and messages Search Console
+cannot see.
+
+**When to revisit.** If the pricing page moves inside the top 20, or the Business Profile
+performance report shows the local rankings are producing calls, the picture changes and this is
+worth reopening with him.
+
+Nothing else was touched. The client-work and personal triggers — Attain lead alerts, Eagle Care
+leads sync, the Merchant Center feeds, the weekly Google promo, the morning brief and heartbeat —
+are all still running.
+
 ## Why the site isn't producing clients, and what the SERPs actually look like
 
 Checked 13 Dec 2026. Head commercial queries are not winnable with content, because the pages
