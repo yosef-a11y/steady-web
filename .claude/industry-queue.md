@@ -10,11 +10,11 @@ Status values: `approved` · `approved, with caveats` · `needs Yosef's read` ·
 
 ## Approved — his notes shape the page
 
-*Empty, and it has been since 24 Nov 2026. **Four** weekly runs — 24 Nov, 1 Dec, 8 Dec and
-15 Dec — have now shipped no industry page. Past a month this stops being a queue that is
-temporarily empty and becomes an automation that fires every week and cannot do anything.
-The thing to raise with Yosef is no longer "which industry next"; see the note at the end of
-this file.*
+*Empty, and it has been since 24 Nov 2026. **Five** weekly runs — 24 Nov, 1 Dec, 8 Dec,
+15 Dec and 22 Dec — have now shipped no industry page. Past a month this stops being a queue
+that is temporarily empty and becomes an automation that fires every week and cannot do
+anything. The thing to raise with Yosef is no longer "which industry next"; see the note at
+the end of this file, and the measured evidence added to it on 22 Dec.*
 
 ---
 
@@ -227,3 +227,37 @@ exist in its current form:
 
 Not decided here. It is his automation and his business. But it should stop firing into
 nothing every Tuesday while nobody notices.
+
+### What the Search Console data says about industry pages (added 22 Dec 2026)
+
+The 18 Dec pull gives this question real numbers for the first time, and they are worth having
+before the next run argues about which industry to build.
+
+| Page | Impr | Pos | Clicks |
+| --- | --- | --- | --- |
+| `/home-care-marketing/` | 755 | 48.9 | 0 |
+| `/multifamily-apartment-marketing/` | 686 | 53.1 | 0 |
+| `/google-ads-for-self-storage/` | 332 | 48.4 | 0 |
+| `/google-ads-for-law-firms/` | 296 | 62.3 | 0 |
+| `/addiction-treatment-marketing/` | 198 | 61.4 | 0 |
+
+**2,267 impressions, zero clicks, across sixteen months.**
+
+The important nuance: this is not evidence the pages are badly written. Home care matches real
+on-topic demand — "home care google ads" (117 impressions), "google ads for home care" (86),
+"google ads home care" (83), "pay-per-click advertising for home care" (46) and a long tail
+besides, all genuine buyer queries from agency owners. The pages are meeting the right searches.
+
+They are simply ranking at positions 45 to 62, where expected click-through is about 0.1% to
+0.2%. At roughly 47 impressions a month at position 49, one click across the whole period would
+be the expectation. Zero is inside the noise. **Position 50 produces nothing for anybody**, and
+no amount of rewriting changes that.
+
+So the honest read is that a sixth industry page would also land at position 50 and also produce
+nothing, until the domain has enough authority for these pages to surface. That is the same
+conclusion `seo-to-clients.md` reached from the SERP side, now confirmed from the traffic side.
+
+It also sharpens what "winnable" means here. The pricing page takes 7.4% of clicks from position
+43 — a genuine outlier that proves intent can beat depth when the query is commercial enough and
+nothing stronger owns the page. The industry pages do not have that, and nothing in this file's
+candidate list looks like it would.
