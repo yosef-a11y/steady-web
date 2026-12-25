@@ -66,6 +66,9 @@
       },
       "about": {
         "@id": "https://steadygrowthmarketing.com/glossary/#terms"
+      },
+      "mainEntity": {
+        "@id": "https://steadygrowthmarketing.com/glossary/#faq"
       }
     },
     {
@@ -418,6 +421,76 @@
           }
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://steadygrowthmarketing.com/glossary/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's a good ROAS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There isn't a number, and anyone who gives you one without asking about your margin is guessing. Return on ad spend describes revenue, not profit. A store with 70% contribution margin and a store with 20% can report identical ROAS and be in completely different health — the first is making money, the second is buying revenue at a loss. The usable version is a target worked backwards from your own contribution margin, set per product group rather than for the account, since margin varies more between products than campaigns do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between ROAS and blended ROAS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ROAS is revenue divided by spend inside one ad platform, as that platform reports it. Blended ROAS is total business revenue divided by total advertising spend across every channel. The gap between them is usually double-counting: Google and Meta will each claim credit for the same order, so adding platform numbers together produces more revenue than the business actually took. Blended is closer to the truth but cannot tell you which channel produced the growth, so most accounts need both — blended for whether advertising is working, platform figures for where to move budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between ACoS and TACoS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ACoS divides ad spend by the revenue attributed to those ads. TACoS divides the same spend by total revenue, advertised and organic together. The difference matters because Amazon advertising lifts organic rank: a campaign can look expensive on ACoS while pulling the whole product up the organic results, and ACoS cannot see that. Falling TACoS alongside rising revenue is the signal that advertising is building something rather than renting it. Judging a whole Amazon account on ACoS alone is how sellers cut the campaigns doing the most useful work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between physical and economic occupancy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Physical occupancy is the share of units rented. Economic occupancy is rent actually collected as a share of what the facility would collect at full occupancy and full rates. They separate when a site is discounting heavily, has never raised rates on tenants in place, or has a delinquency problem — so a facility can be physically near-full and economically weak at the same time. When that gap is the problem, more advertising makes it worse rather than better, because it adds more tenants at the same discounted rates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between a reservation and a move-in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A reservation is a held unit; a move-in is a completed rental with a paying tenant. Reservations cost nothing to make and a meaningful share never arrive. That matters because the ad account optimizes toward whatever you tell it to count: point it at reservations and automated bidding will reliably find more people who enjoy making reservations. Sending the completed move-in back as the conversion, with the unit size and rate attached, is what lets bidding learn the difference between a cheap move-in and a good one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why separate brand and non-brand search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because mixing them hides whether an account is growing. Searches for your own company name are cheap and convert well, since the person already decided to find you. Averaged together with competitive non-brand terms, that performance flatters everything around it, and a mediocre acquisition account can look fine for a long time. Separated, you can see what new demand actually costs. It is the most common way accounts hide their own problems, and the fastest thing to fix in reporting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't some healthcare advertisers use remarketing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google lists Health among its sensitive interest categories, and advertisers promoting services in a sensitive category cannot use advertiser-curated audiences — remarketing lists, Customer Match, lookalike segments and audience expansion all go together. So a provider generally cannot retarget people who visited its services pages. Google's own predefined audiences still work. One useful exception: Google clarified in May 2025 that the category excludes content directed at healthcare professionals in their professional capacity, so staff recruiting campaigns usually sit outside the restriction that binds patient-facing ones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between the Google Ad Grant and a paid Google Ads account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Ad Grant is free search advertising for eligible 501(c)(3) organizations, and it carries rules a paid account does not: a bid cap that keeps it out of competitive auctions, keyword and quality requirements, an account-wide click-through floor that can suspend it, and search only — no Shopping, Display or YouTube. The allowance is a daily ceiling rather than a pot you can draw down, so it cannot surge for a year-end appeal. The two are not alternatives: a grant handles steady service and volunteer demand, while anything needing remarketing, reach or a contested auction needs paid money."
+          }
+        }
+      ]
     }
   ]
 }
@@ -726,6 +799,80 @@
     <a href="/google-ads-for-nonprofits/">Google Ads for nonprofits</a>. The full set is on the
     <a href="/guides/">guides index</a>.</p>
 
+  </div>
+</section>
+
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label">Straight answers</p>
+      <h2>Questions these terms raise</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's a good ROAS?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>There isn't a number, and anyone who gives you one without asking about your margin is guessing. Return on ad spend describes revenue, not profit. A store with 70% contribution margin and a store with 20% can report identical ROAS and be in completely different health — the first is making money, the second is buying revenue at a loss. The usable version is a target worked backwards from your own contribution margin, set per product group rather than for the account, since margin varies more between products than campaigns do.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's the difference between ROAS and blended ROAS?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>ROAS is revenue divided by spend inside one ad platform, as that platform reports it. Blended ROAS is total business revenue divided by total advertising spend across every channel. The gap between them is usually double-counting: Google and Meta will each claim credit for the same order, so adding platform numbers together produces more revenue than the business actually took. Blended is closer to the truth but cannot tell you which channel produced the growth, so most accounts need both — blended for whether advertising is working, platform figures for where to move budget.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's the difference between ACoS and TACoS?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>ACoS divides ad spend by the revenue attributed to those ads. TACoS divides the same spend by total revenue, advertised and organic together. The difference matters because Amazon advertising lifts organic rank: a campaign can look expensive on ACoS while pulling the whole product up the organic results, and ACoS cannot see that. Falling TACoS alongside rising revenue is the signal that advertising is building something rather than renting it. Judging a whole Amazon account on ACoS alone is how sellers cut the campaigns doing the most useful work.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's the difference between physical and economic occupancy?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Physical occupancy is the share of units rented. Economic occupancy is rent actually collected as a share of what the facility would collect at full occupancy and full rates. They separate when a site is discounting heavily, has never raised rates on tenants in place, or has a delinquency problem — so a facility can be physically near-full and economically weak at the same time. When that gap is the problem, more advertising makes it worse rather than better, because it adds more tenants at the same discounted rates.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's the difference between a reservation and a move-in?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>A reservation is a held unit; a move-in is a completed rental with a paying tenant. Reservations cost nothing to make and a meaningful share never arrive. That matters because the ad account optimizes toward whatever you tell it to count: point it at reservations and automated bidding will reliably find more people who enjoy making reservations. Sending the completed move-in back as the conversion, with the unit size and rate attached, is what lets bidding learn the difference between a cheap move-in and a good one.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Why separate brand and non-brand search?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Because mixing them hides whether an account is growing. Searches for your own company name are cheap and convert well, since the person already decided to find you. Averaged together with competitive non-brand terms, that performance flatters everything around it, and a mediocre acquisition account can look fine for a long time. Separated, you can see what new demand actually costs. It is the most common way accounts hide their own problems, and the fastest thing to fix in reporting.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Why can't some healthcare advertisers use remarketing?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Google lists Health among its sensitive interest categories, and advertisers promoting services in a sensitive category cannot use advertiser-curated audiences — remarketing lists, Customer Match, lookalike segments and audience expansion all go together. So a provider generally cannot retarget people who visited its services pages. Google's own predefined audiences still work. One useful exception: Google clarified in May 2025 that the category excludes content directed at healthcare professionals in their professional capacity, so staff recruiting campaigns usually sit outside the restriction that binds patient-facing ones.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">What's the difference between the Google Ad Grant and a paid Google Ads account?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>The Ad Grant is free search advertising for eligible 501(c)(3) organizations, and it carries rules a paid account does not: a bid cap that keeps it out of competitive auctions, keyword and quality requirements, an account-wide click-through floor that can suspend it, and search only — no Shopping, Display or YouTube. The allowance is a daily ceiling rather than a pot you can draw down, so it cannot surge for a year-end appeal. The two are not alternatives: a grant handles steady service and volunteer demand, while anything needing remarketing, reach or a contested auction needs paid money.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label">Keep reading</p>
+      <h2>Related</h2>
+    </div>
+    <div class="industries-grid">
+      <a class="industry-card animate-in" href="/guides/">
+        <h3>All guides</h3>
+        <p>Every page on the site, by industry and by question — where each of these terms is argued out in full.</p>
+        <span class="related-cta">Read more <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a class="industry-card animate-in" href="/ecommerce-ppc-agency/">
+        <h3>E-commerce PPC and Shopping</h3>
+        <p>Margin, blended ROAS and the feed: where most of the measurement terms above actually bite.</p>
+        <span class="related-cta">Read more <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a class="industry-card animate-in" href="/google-ads-management-cost/">
+        <h3>What Google Ads management costs</h3>
+        <p>The three fee models, what a fee should cover, and the pricing patterns worth walking away from.</p>
+        <span class="related-cta">Read more <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <a class="industry-card animate-in" href="/google-ads-consultant/">
+        <h3>Google Ads consulting</h3>
+        <p>What a consultant does that an agency usually doesn’t, and when the diagnosis is the whole product.</p>
+        <span class="related-cta">Read more <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
   </div>
 </section>
 
