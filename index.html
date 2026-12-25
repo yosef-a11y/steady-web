@@ -52,35 +52,143 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["ProfessionalService", "Organization"],
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
       "@id": "https://steadygrowthmarketing.com/#org",
       "name": "Steady Growth Marketing",
       "alternateName": [
         "Steady Growth Marketing - Google Ads Experts",
         "SGM"
       ],
-      "sameAs": ["https://share.google/6mDP0GzZTPk6IciF5"],
+      "sameAs": [
+        "https://share.google/6mDP0GzZTPk6IciF5"
+      ],
       "url": "https://steadygrowthmarketing.com/",
-      "logo": { "@type": "ImageObject", "url": "https://steadygrowthmarketing.com/images/logo-mark.svg" },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://steadygrowthmarketing.com/images/logo-mark.svg"
+      },
       "image": "https://steadygrowthmarketing.com/images/og-image.png",
       "description": "Steady Growth Marketing is a Google Ads agency and growth marketing consultancy based in Lakewood, New Jersey, that plans, runs, and optimizes paid search, Google Shopping, Performance Max, and Meta Ads campaigns for e-commerce stores and lead-generation businesses across the United States. Engagements are month to month, clients keep full ownership of their ad accounts and data, and results are reported in revenue and cost per lead rather than clicks.",
       "slogan": "Your ads should make money. We make sure they do.",
       "email": "yosef@steadygrowthmarketing.com",
       "telephone": "+1-732-523-1578",
       "priceRange": "$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Lakewood", "addressRegion": "NJ", "addressCountry": "US" },
-      "areaServed": { "@type": "Country", "name": "United States" },
-      "knowsAbout": ["Google Ads", "Google Shopping", "Performance Max", "Meta Ads", "Facebook Ads", "Google Merchant Center", "Google Analytics 4", "Google Tag Manager", "Conversion tracking", "E-commerce advertising", "Lead generation", "Return on ad spend"],
-      "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Services", "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Ads Management", "provider": { "@id": "https://steadygrowthmarketing.com/#org" }, "description": "Search, Shopping, Performance Max and Display campaigns built and optimized around margin and cost per acquisition, with conversion tracking verified end to end." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Meta Ads Management", "provider": { "@id": "https://steadygrowthmarketing.com/#org" }, "description": "Facebook and Instagram paid social campaigns for e-commerce and lead generation, optimized toward revenue and qualified leads." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-Commerce Consulting", "provider": { "@id": "https://steadygrowthmarketing.com/#org" }, "description": "Google Merchant Center setup, product feed optimization, Shopping campaign architecture and checkout conversion optimization for online stores." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lead Generation", "provider": { "@id": "https://steadygrowthmarketing.com/#org" }, "description": "Landing pages, funnel and audience strategy, and lead-quality scoring fed back into bidding so campaigns optimize toward closed business." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Analytics & Reporting", "provider": { "@id": "https://steadygrowthmarketing.com/#org" }, "description": "GA4 and Google Tag Manager implementation, enhanced and server-side conversion tracking, and dashboards tied to revenue rather than sessions." } }
-      ] }
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lakewood",
+        "addressRegion": "NJ",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Google Ads",
+        "Google Shopping",
+        "Performance Max",
+        "Meta Ads",
+        "Facebook Ads",
+        "Google Merchant Center",
+        "Google Analytics 4",
+        "Google Tag Manager",
+        "Conversion tracking",
+        "E-commerce advertising",
+        "Lead generation",
+        "Return on ad spend"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Google Ads Management",
+              "provider": {
+                "@id": "https://steadygrowthmarketing.com/#org"
+              },
+              "description": "Search, Shopping, Performance Max and Display campaigns built and optimized around margin and cost per acquisition, with conversion tracking verified end to end."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meta Ads Management",
+              "provider": {
+                "@id": "https://steadygrowthmarketing.com/#org"
+              },
+              "description": "Facebook and Instagram paid social campaigns for e-commerce and lead generation, optimized toward revenue and qualified leads."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-Commerce Consulting",
+              "provider": {
+                "@id": "https://steadygrowthmarketing.com/#org"
+              },
+              "description": "Google Merchant Center setup, product feed optimization, Shopping campaign architecture and checkout conversion optimization for online stores."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Lead Generation",
+              "provider": {
+                "@id": "https://steadygrowthmarketing.com/#org"
+              },
+              "description": "Landing pages, funnel and audience strategy, and lead-quality scoring fed back into bidding so campaigns optimize toward closed business."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Analytics & Reporting",
+              "provider": {
+                "@id": "https://steadygrowthmarketing.com/#org"
+              },
+              "description": "GA4 and Google Tag Manager implementation, enhanced and server-side conversion tracking, and dashboards tied to revenue rather than sessions."
+            }
+          }
+        ]
+      }
     },
-    { "@type": "WebSite", "@id": "https://steadygrowthmarketing.com/#website", "url": "https://steadygrowthmarketing.com/", "name": "Steady Growth Marketing", "publisher": { "@id": "https://steadygrowthmarketing.com/#org" }, "inLanguage": "en-US" },
-    { "@type": "WebPage", "@id": "https://steadygrowthmarketing.com/#webpage", "url": "https://steadygrowthmarketing.com/", "name": "Google Ads Agency for E-Commerce & Lead Gen | Steady Growth", "description": "Google Ads agency for e-commerce and lead-gen brands. Shopping, Performance Max and Meta Ads, reported in revenue, not clicks. Month to month. Free audit.", "isPartOf": { "@id": "https://steadygrowthmarketing.com/#website" }, "about": { "@id": "https://steadygrowthmarketing.com/#org" }, "inLanguage": "en-US" }
+    {
+      "@type": "WebSite",
+      "@id": "https://steadygrowthmarketing.com/#website",
+      "url": "https://steadygrowthmarketing.com/",
+      "name": "Steady Growth Marketing",
+      "publisher": {
+        "@id": "https://steadygrowthmarketing.com/#org"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://steadygrowthmarketing.com/#webpage",
+      "url": "https://steadygrowthmarketing.com/",
+      "name": "Google Ads Agency for E-Commerce & Lead Gen | Steady Growth",
+      "description": "Google Ads agency for e-commerce and lead-gen brands. Shopping, Performance Max and Meta Ads, reported in revenue, not clicks. Month to month. Free audit.",
+      "isPartOf": {
+        "@id": "https://steadygrowthmarketing.com/#website"
+      },
+      "about": {
+        "@id": "https://steadygrowthmarketing.com/#org"
+      },
+      "inLanguage": "en-US",
+      "mainEntity": {
+        "@id": "https://steadygrowthmarketing.com/#faq"
+      }
+    }
   ]
 }
 </script>
@@ -88,21 +196,88 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://steadygrowthmarketing.com/#faq",
   "mainEntity": [
-    { "@type": "Question", "name": "Are you a Google Ads agency or a growth marketing consultant?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Both. Steady Growth Marketing is a Google Ads agency in that it builds and runs the campaigns itself, and a growth marketing consultancy in that the strategy, budget allocation, and measurement plan come from the same person who executes them, with no handoff to a junior team." } },
-    { "@type": "Question", "name": "How quickly will I see results?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Most accounts show measurable movement in cost-per-acquisition within the first 30 to 45 days. Meaningful compounding growth typically shows up in months two through four, once we have enough conversion data to optimize bidding and creative with confidence." } },
-    { "@type": "Question", "name": "Do you require long-term contracts?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. We work month to month. If the numbers stop making sense for your business, you should be free to leave — that keeps us accountable to performance rather than paperwork." } },
-    { "@type": "Question", "name": "What's the minimum ad budget you work with?",
-      "acceptedAnswer": { "@type": "Answer", "text": "We generally work best with businesses spending at least $3,000 per month on ads. Below that, the data volume makes it hard to optimize responsibly — and we'll tell you honestly if we're not the right fit yet." } },
-    { "@type": "Question", "name": "Who actually manages my account?",
-      "acceptedAnswer": { "@type": "Answer", "text": "You work directly with the strategist running your account. No account-manager relay, no junior handoff after the sales call." } },
-    { "@type": "Question", "name": "Do I own my ad accounts and data?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Always. We build inside accounts you own, on your billing, with your admin access. If we ever part ways, everything we built stays with you — campaigns, tracking, and historical data included." } },
-    { "@type": "Question", "name": "What does the free audit include?",
-      "acceptedAnswer": { "@type": "Answer", "text": "A review of your account structure, wasted spend, conversion tracking accuracy, and competitive positioning — delivered as a clear list of specific opportunities with estimated impact. No obligation, and it's yours to keep whether or not we work together." } }
+    {
+      "@type": "Question",
+      "name": "Are you a Google Ads agency or a growth marketing consultant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both, and that's deliberate. Steady Growth Marketing is a Google Ads agency in the sense that we build and run the campaigns ourselves. It's a growth marketing consultancy in the sense that the strategy, budget allocation, and measurement plan come from the same person who executes them. You get consultant-level thinking without a handoff to a junior team. More on how consulting engagements work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you do SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We run paid advertising — Google Ads, Google Shopping, Performance Max, Meta Ads and Amazon Ads — along with the conversion tracking underneath it. We don't sell search engine optimization, link building or content marketing. Worth saying plainly, because local search surfaces us for SEO queries fairly often and that's an inquiry we'd only turn down. If you want both, hire someone for the SEO side and we'll run the paid side alongside them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you charge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We quote after the free audit, because the honest number depends on what the audit finds: how much spend is involved, how many campaigns and markets, whether the tracking works, and whether the landing pages need attention. Quoting before that is guessing. Agencies generally bill one of three ways — a percentage of ad spend, a flat monthly retainer, or a base fee plus a share of results — and what Google Ads management costs sets out how each behaves and which pricing patterns are worth walking away from."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you take over an existing account, or do you start from scratch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually take it over, and usually that's better. An account with history has conversion data, search terms and spending patterns worth keeping, and starting fresh throws away the learning along with the problems. The audit comes first either way, because most accounts that arrive aren't short of management — they're carrying two or three specific faults nobody went looking for. Occasionally the structure is beyond repairing in place and we'll say so, but that's the exception rather than the opening move."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly will I see results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most accounts show measurable movement in cost per acquisition within the first 30 to 45 days. Meaningful compounding growth typically shows up in months two through four, once there's enough conversion data to optimize bidding and creative with confidence. Anyone promising a transformation in week one is selling something."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you require long-term contracts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We work month to month. If the numbers stop making sense for your business, you should be free to walk — that keeps us accountable to performance rather than paperwork."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the minimum ad budget you work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We generally work best with businesses spending at least $3,000 per month on ads. Below that, there isn't enough data volume to optimize responsibly — and we'll tell you honestly if we're not the right fit yet, along with what to focus on instead. How Google Ads management is priced."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who actually manages my account day to day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You work directly with the strategist running your account. No account-manager relay, no junior handoff after the sales call, no offshore team you've never met touching your budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I own my ad accounts and data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Always. We build inside accounts you own, on your billing, with your admin access. If we ever part ways, everything we built stays with you — campaigns, tracking setup, and historical data included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What exactly does the free audit include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A review of your account structure, wasted spend, conversion tracking accuracy, and competitive positioning — delivered as a clear list of specific opportunities with estimated impact. No obligation, and it's yours to keep whether or not we end up working together."
+      }
+    }
   ]
 }
 </script>
@@ -882,6 +1057,18 @@
           <span class="faq-icon" aria-hidden="true"></span>
         </button>
         <div class="faq-a"><div><p>Both, and that's deliberate. Steady Growth Marketing is a Google Ads agency in the sense that we build and run the campaigns ourselves. It's a growth marketing consultancy in the sense that the strategy, budget allocation, and measurement plan come from the same person who executes them. You get consultant-level thinking without a handoff to a junior team. <a href="/growth-marketing-consultant/">More on how consulting engagements work.</a></p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Do you do SEO?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>No. We run paid advertising &mdash; Google Ads, Google Shopping, Performance Max, Meta Ads and Amazon Ads &mdash; along with the conversion tracking underneath it. We don't sell search engine optimization, link building or content marketing. Worth saying plainly, because local search surfaces us for SEO queries fairly often and that's an inquiry we'd only turn down. If you want both, hire someone for the SEO side and we'll run the paid side alongside them.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">How do you charge?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>We quote after the free audit, because the honest number depends on what the audit finds: how much spend is involved, how many campaigns and markets, whether the tracking works, and whether the landing pages need attention. Quoting before that is guessing. Agencies generally bill one of three ways &mdash; a percentage of ad spend, a flat monthly retainer, or a base fee plus a share of results &mdash; and <a href="/google-ads-management-cost/">what Google Ads management costs</a> sets out how each behaves and which pricing patterns are worth walking away from.</p></div></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q" aria-expanded="false">Can you take over an existing account, or do you start from scratch?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><div><p>Usually take it over, and usually that's better. An account with history has conversion data, search terms and spending patterns worth keeping, and starting fresh throws away the learning along with the problems. The audit comes first either way, because most accounts that arrive aren't short of management &mdash; they're carrying two or three specific faults nobody went looking for. Occasionally the structure is beyond repairing in place and we'll say so, but that's the exception rather than the opening move.</p></div></div>
       </div>
       <div class="faq-item animate-in">
         <button class="faq-q" aria-expanded="false">
