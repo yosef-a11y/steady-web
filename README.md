@@ -381,11 +381,19 @@ how good the page is.
 
 ## The daily rank watch (28 Dec 2026)
 
-Trigger `trig_01MgDuMu2h9WRhmX5msw2GTs`, "Daily rank watch", 7:12am ET every day, fresh session per
-run. It replaces the five paused content triggers: those published pages on a schedule, this one
-measures a SERP first and changes the site only when the measurement says to. The procedure, the bar
-a change has to clear, the target bank and the append-only log all live in
-`.claude/daily-rank-watch.md` — read that before touching this task.
+Trigger `trig_012LBbpZ2DhgUg95ngVC861v`, "Daily rank watch", 7:12am ET every day. It replaces the five
+paused content triggers: those published pages on a schedule, this one measures a SERP first and
+changes the site only when the measurement says to. The procedure, the bar a change has to clear, the
+target bank and the append-only log all live in `.claude/daily-rank-watch.md` — read that before
+touching this task.
+
+Like the five weekly triggers before it, it fires into the ongoing session
+(`session_0165RLkbwCaTRB8DD84d1iHV`) rather than spawning a fresh one, so the run already has the repo
+checked out at `/home/user/steady-web`. **Do not recreate this as a fresh-session trigger.** A
+fresh-session trigger starts with no repositories attached, so the first `git` command fails and the
+run does nothing — that mistake was made and reverted on 28 Dec. If the session is ever gone and the
+task has to be rebuilt, either bind it to the new session the same way or attach the repository to the
+routine at claude.ai first.
 
 A run that finds nothing worth changing appends a log line saying so and stops. That is the task
 working, not the task failing.
