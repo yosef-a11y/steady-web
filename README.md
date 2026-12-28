@@ -379,6 +379,17 @@ how good the page is.
 - **Keep titles at 60 rendered characters or fewer**, counting decoded length, since `&amp;` is
   one character on screen and five in the file. All 31 pages currently comply.
 
+## The daily rank watch (28 Dec 2026)
+
+Trigger `trig_01MgDuMu2h9WRhmX5msw2GTs`, "Daily rank watch", 7:12am ET every day, fresh session per
+run. It replaces the five paused content triggers: those published pages on a schedule, this one
+measures a SERP first and changes the site only when the measurement says to. The procedure, the bar
+a change has to clear, the target bank and the append-only log all live in
+`.claude/daily-rank-watch.md` — read that before touching this task.
+
+A run that finds nothing worth changing appends a log line saying so and stops. That is the task
+working, not the task failing.
+
 ## The five weekly content triggers are PAUSED (22 Dec 2026)
 
 Yosef paused them on 22 Dec after seeing the 16-month Search Console data. **Do not re-enable
