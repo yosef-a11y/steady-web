@@ -1,0 +1,107 @@
+# Daily rank watch
+
+A daily task, created 28 Dec 2026 at Yosef's request: do something every day to rank higher in
+Google and in answer engines.
+
+## Why this is shaped the way it is
+
+Five weekly content triggers were paused on 22 Dec because the evidence said more pages were not
+the constraint: 2,267 impressions and zero clicks from the industry pages, 1,097 and zero from
+e-commerce, everything sitting at positions 45 to 65. Running a *content* task seven times a week
+would be that mistake at seven times the speed.
+
+So this task is **measurement first, action only on evidence**. Each day it takes one target,
+checks what is actually true about it today, and writes the finding down. It changes the site only
+when the check turns up something specific. The compounding value is the record: after a month
+there are thirty SERPs examined, which is competitive intelligence the site has never had, and
+after a quarter the log shows movement.
+
+## The bar for changing the site
+
+Make a change **only** when the day's check produces all three:
+
+1. A specific page that is the right home for it,
+2. A specific gap in that page — a question it does not answer, a claim it leaves vague, a
+   competitor covering something it does not — found by actually looking at the SERP,
+3. A change that could plausibly move that page for that query.
+
+If any one of those is missing, **write the finding and change nothing.** "No action today" is a
+good outcome and should be the common one. Three or four changes a month is a healthy rate for
+this task; twenty is a sign it has drifted back into producing content for its own sake.
+
+Never make a change to have made one. Never add a page. Never pad word counts. The hard rules in
+`README.md` and the no-invented-facts rule apply exactly as they do everywhere else.
+
+## How a day runs
+
+1. `git pull --rebase`, then `node tools/verify.mjs`. **A verification failure outranks the day's
+   target** — fix it, ship it, and that is the day's work.
+2. Pick the target: the one in the bank below with the oldest "last checked" date.
+3. Check it. Search the query. Record who owns page one, whether this site appears and roughly
+   where, and what the top results give the searcher that we do not. Where the query is a
+   question, note whether page one is dominated by a platform's own documentation — if it is, the
+   ceiling is fixed and the target should be marked `capped` and skipped in future.
+4. Decide against the bar above. Act or don't.
+5. Append one line to the log. Commit either way, so the record is continuous.
+
+## What this task cannot do
+
+It cannot build authority, which is the actual constraint. Backlinks and third-party citations
+come from the Clutch listing and client reviews in `seo-to-clients.md`, and that is Yosef's to do.
+It also cannot query ChatGPT, Claude or Perplexity directly to see whether they cite the site —
+only ordinary web search is available here, so "does an answer engine cite us" is approximated by
+whether the site surfaces for question-shaped queries, and that approximation should be stated
+rather than glossed.
+
+## Target bank
+
+Grouped by priority. The pricing cluster is first because it is the only proven commercial asset
+on the site: `/google-ads-management-cost/` earns 7.41% click-through from average position 43.6,
+which is page-one behaviour from page five.
+
+### Tier 1 — the pricing cluster (proven: 21 of ~160 real clicks)
+| Query | Impr | Pos | Last checked | Note |
+| --- | --- | --- | --- | --- |
+| google ads management fee | 189 | 43.6 | — | 7.41% CTR, the outlier |
+| google ads management pricing | 871 | 51.2 | — | biggest untapped |
+| google ads management cost | 374 | 46.6 | — | |
+| google ads agency pricing | 72 | 62.7 | — | |
+| how much does google ads management cost | 44 | 43.1 | — | question shape |
+| flat fee google ads management | 12 | 70.7 | — | |
+| how much to charge for google ads management | 58 | 47.0 | — | agency-side searcher |
+
+### Tier 2 — question shapes (where this site ranks 3 to 9, not 40 to 60)
+| Query | Last checked | Note |
+| --- | --- | --- |
+| what is a good ROAS | — | glossary FAQ answers it honestly |
+| what is the difference between ACoS and TACoS | — | glossary |
+| do google ads work for aba therapy practices | — | already pos 6.9 |
+| what is economic occupancy self storage | — | glossary |
+| why are my merchant center products disapproved | — | likely `capped`, Google owns it |
+| can google ad grant be used for everything | — | |
+| what is the difference between ROAS and blended ROAS | — | glossary |
+| should i hire a google ads agency or consultant | — | |
+
+### Tier 3 — consultant-shaped commercial (open where agency-shaped is not)
+| Query | Last checked | Note |
+| --- | --- | --- |
+| ecommerce ppc consultant | — | 15 Dec: no agency domains on page one |
+| google ads consultant | 110 impr, pos 13.1 | — |
+| growth marketing consultant | 3,372 impr, pos 8.9 | — |
+| google shopping consultant | — | |
+
+### Tier 4 — local (mostly map-pack; low expected value, check rarely)
+| Query | Last checked | Note |
+| --- | --- | --- |
+| google ads agency new jersey | — | directories own it |
+| google ads expert near me | — | pos 3.0, 2 clicks |
+
+---
+
+## Log
+
+Append one line per day. Keep it to a line unless the finding needs more.
+
+| Date | Target | Finding | Action |
+| --- | --- | --- | --- |
+| 28 Dec 2026 | google ads management pricing (871 impr, pos 51.2, 0 clicks) | Not a capped SERP — Vendasta, OuterBox, WebFX, RankTracker and several smaller shops split page one, no platform owns it. Every ranking page gives a decision rule tied to the reader's own situation. Our page had the three models compared in a table (including a "Suits" column) but no prose decision rule and no question-shaped FAQ. First grep missed the table because it was case-sensitive — **run content greps with `-i`.** | Added a "Which model fits you" prose section to `/google-ads-management-cost/` framed as two questions about the reader's account (stable spend vs swinging; labour vs results), plus the honest note about budgets below a workable fee, plus one FAQ: "Which pricing model should I choose?" No table — the page already has one. |
