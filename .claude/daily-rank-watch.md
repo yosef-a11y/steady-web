@@ -62,8 +62,8 @@ which is page-one behaviour from page five.
 ### Tier 1 — the pricing cluster (proven: 21 of ~160 real clicks)
 | Query | Impr | Pos | Last checked | Note |
 | --- | --- | --- | --- | --- |
-| google ads management fee | 189 | 43.6 | — | 7.41% CTR, the outlier |
-| google ads management pricing | 871 | 51.2 | — | biggest untapped |
+| google ads management fee | 189 | 43.6 | 29 Dec 2026 | 7.41% CTR, the outlier. SERP is thin — nine of ten results are small unknown domains |
+| google ads management pricing | 871 | 51.2 | 28 Dec 2026 | biggest untapped. Vendasta, OuterBox, WebFX, RankTracker split page one |
 | google ads management cost | 374 | 46.6 | — | |
 | google ads agency pricing | 72 | 62.7 | — | |
 | how much does google ads management cost | 44 | 43.1 | — | question shape |
@@ -105,3 +105,4 @@ Append one line per day. Keep it to a line unless the finding needs more.
 | Date | Target | Finding | Action |
 | --- | --- | --- | --- |
 | 28 Dec 2026 | google ads management pricing (871 impr, pos 51.2, 0 clicks) | Not a capped SERP — Vendasta, OuterBox, WebFX, RankTracker and several smaller shops split page one, no platform owns it. Every ranking page gives a decision rule tied to the reader's own situation. Our page had the three models compared in a table (including a "Suits" column) but no prose decision rule and no question-shaped FAQ. First grep missed the table because it was case-sensitive — **run content greps with `-i`.** | Added a "Which model fits you" prose section to `/google-ads-management-cost/` framed as two questions about the reader's account (stable spend vs swinging; labour vs results), plus the honest note about budgets below a workable fee, plus one FAQ: "Which pricing model should I choose?" No table — the page already has one. |
+| 29 Dec 2026 | google ads management fee (189 impr, pos 43.6, 7.41% CTR — the outlier) | **The SERP is thin.** Nine of ten page-one results are small unknown domains (skillmammoth, lotiva, webiclouds, gclidtracker, get-ryze.ai, whatshouldicharge.io, goodatmarketing, builtrightdigital, repairmarketingsolutions); only OuterBox is a known name. Materially weaker than yesterday's "pricing" SERP for the same topic, which had Vendasta, WebFX and RankTracker. So the 7.41% CTR is partly a thin-SERP effect, not only good content, and the reason we sit at 43.6 on the *weaker* field is authority, not content. Ranges, setup fees and price-the-work reasoning are all already on the page — not gaps. One real omission: every source lists **hourly** as a billing model; we asserted three. | Added one paragraph, "And one you'll see occasionally: hourly" — where it fits (audits, one-off builds, a few hours on someone else's account), why it's a poor fit for ongoing management (bills attention, not results, and discourages the short frequent check), and the question to ask. Reworded the intro to "prices ongoing management one of three ways" so the claim is accurate. No FAQ, no table, no padding. Justified on AEO grounds rather than ranking: asserting three where the corroborated answer is four is a liability for answer engines. |
