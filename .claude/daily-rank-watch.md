@@ -60,11 +60,21 @@ on the site: `/google-ads-management-cost/` earns 7.41% click-through from avera
 which is page-one behaviour from page five.
 
 ### Tier 1 — the pricing cluster (proven: 21 of ~160 real clicks)
+
+**Content-saturated as of 30 Dec, after three consecutive checks.** All three SERPs checked so far
+are made up almost entirely of small unknown domains, and on all three the page already covers what
+page one offers — ranges, onboarding fees, account ownership, the freelancer/agency/in-house
+comparison, the small-budget floor, price-the-work reasoning. Three near-identical queries produced
+one small accuracy fix between them. **Check the remaining rows here rarely.** What is left to learn
+about this cluster is not on the page, it is that the competition is weak and we still sit at 43 to
+51, which isolates authority as the binding constraint and points at the Clutch listing and client
+reviews in `seo-to-clients.md` — Yosef's to do, not this task's. Prefer Tier 2 and Tier 3 from here,
+where the site ranks 3 to 9 rather than 43 to 60 and a content change has somewhere to move to.
 | Query | Impr | Pos | Last checked | Note |
 | --- | --- | --- | --- | --- |
 | google ads management fee | 189 | 43.6 | 29 Dec 2026 | 7.41% CTR, the outlier. SERP is thin — nine of ten results are small unknown domains |
 | google ads management pricing | 871 | 51.2 | 28 Dec 2026 | biggest untapped. Vendasta, OuterBox, WebFX, RankTracker split page one |
-| google ads management cost | 374 | 46.6 | — | |
+| google ads management cost | 374 | 46.6 | 30 Dec 2026 | page already covers everything the SERP offers |
 | google ads agency pricing | 72 | 62.7 | — | |
 | how much does google ads management cost | 44 | 43.1 | — | question shape |
 | flat fee google ads management | 12 | 70.7 | — | |
@@ -106,3 +116,4 @@ Append one line per day. Keep it to a line unless the finding needs more.
 | --- | --- | --- | --- |
 | 28 Dec 2026 | google ads management pricing (871 impr, pos 51.2, 0 clicks) | Not a capped SERP — Vendasta, OuterBox, WebFX, RankTracker and several smaller shops split page one, no platform owns it. Every ranking page gives a decision rule tied to the reader's own situation. Our page had the three models compared in a table (including a "Suits" column) but no prose decision rule and no question-shaped FAQ. First grep missed the table because it was case-sensitive — **run content greps with `-i`.** | Added a "Which model fits you" prose section to `/google-ads-management-cost/` framed as two questions about the reader's account (stable spend vs swinging; labour vs results), plus the honest note about budgets below a workable fee, plus one FAQ: "Which pricing model should I choose?" No table — the page already has one. |
 | 29 Dec 2026 | google ads management fee (189 impr, pos 43.6, 7.41% CTR — the outlier) | **The SERP is thin.** Nine of ten page-one results are small unknown domains (skillmammoth, lotiva, webiclouds, gclidtracker, get-ryze.ai, whatshouldicharge.io, goodatmarketing, builtrightdigital, repairmarketingsolutions); only OuterBox is a known name. Materially weaker than yesterday's "pricing" SERP for the same topic, which had Vendasta, WebFX and RankTracker. So the 7.41% CTR is partly a thin-SERP effect, not only good content, and the reason we sit at 43.6 on the *weaker* field is authority, not content. Ranges, setup fees and price-the-work reasoning are all already on the page — not gaps. One real omission: every source lists **hourly** as a billing model; we asserted three. | Added one paragraph, "And one you'll see occasionally: hourly" — where it fits (audits, one-off builds, a few hours on someone else's account), why it's a poor fit for ongoing management (bills attention, not results, and discourages the short frequent check), and the question to ask. Reworded the intro to "prices ongoing management one of three ways" so the claim is accurate. No FAQ, no table, no padding. Justified on AEO grounds rather than ranking: asserting three where the corroborated answer is four is a liability for answer engines. |
+| 30 Dec 2026 | google ads management cost (374 impr, pos 46.6) | Same thin SERP shape as yesterday: bootstrapcreative, reliablesoft, skillmammoth, elevarus, hikit.studio, omnicraftservices, webiclouds, get-ryze.ai, repairmarketingsolutions, ingenioushitech — only Reliablesoft is a known name. Checked every angle page one offers against the page, case-insensitively: fee ranges, freelancer vs agency vs in-house, account ownership and conversion-history portability, the small-budget warning, large-account scaling. **All already covered**, several in both prose and FAQ. Nothing clears the bar. | **No change to the site.** Marked Tier 1 content-saturated after three straight checks and re-pointed the task at Tiers 2 and 3, where the site ranks 3 to 9 and a content change has room to move something. The cluster's real lesson is that page one is weak and we are still at 43 to 51, which is an authority problem this task cannot fix. |
